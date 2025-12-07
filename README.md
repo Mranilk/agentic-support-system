@@ -14,7 +14,7 @@ The system is designed to simulate *real-world customer support workflows* using
 Includes the following agents:
 
 #### **1. Planner Agent**
-- Uses Gemini 2.5 Pro to generate a **JSON task plan**
+- Uses Gemini 2.5 flash to generate a **JSON task plan**
 - Identifies which tools to call:
   - FAQ search
   - Order lookup
