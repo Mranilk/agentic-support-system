@@ -1,10 +1,22 @@
 [
   {
     "question": "How can I reset my password?",
-    "answer": "To reset your password, click on 'Forgot Password' on the login page and follow the instructions sent to your email."
+    "answer": "Use the 'Forgot Password' option on the login page."
   },
   {
-    "question": "What is the refund policy?",
-    "answer": "You can request a refund within 30 days of purchase by contacting support with your order ID."
+    "question": "What is your refund policy?",
+    "answer": "Refunds are available within 30 days of purchase if product conditions are met."
+  },
+  {
+    "question": "How long does delivery take?",
+    "answer": "Shipping typically takes 5\u20137 business days."
+  },
+  {
+    "question": "Do you support international shipping?",
+    "answer": "Yes, we ship to selected countries with additional fees."
+  },
+  {
+    "question": "What should I do if my product arrives damaged?",
+    "answer": "Report within 48 hours with photos for replacement/refund."
   }
 ]
